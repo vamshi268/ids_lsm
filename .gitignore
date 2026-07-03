@@ -1,0 +1,23 @@
+# Linux kernel build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+Module.symvers
+modules.order
+built-in.a
+
+# Generated dependency files
+*.cmd
+
+# Temporary files
+*~
+
+# Editors
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
