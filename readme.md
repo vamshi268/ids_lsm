@@ -2,7 +2,7 @@
 
 Kernel-Level Behavioral Intrusion Detection System (IDS) built using the Linux Security Module (LSM) framework.
 
-MYIDS performs **behavior-based intrusion detection** inside the Linux kernel by monitoring process execution and sensitive file access. Instead of relying on predefined attack signatures, it builds per-process behavioral profiles, correlates security events, and generates explainable risk-based alerts.
+MYIDS performs **intrusion detection** inside the Linux kernel by monitoring process execution and sensitive file access. Instead of relying on predefined attack signatures, it builds per-process behavioral profiles, correlates security events, and generates explainable risk-based alerts.
 
 ---
 
@@ -11,7 +11,7 @@ MYIDS performs **behavior-based intrusion detection** inside the Linux kernel by
 - Linux Security Module (LSM) based monitoring
 - Process execution monitoring (`execve`)
 - Sensitive credential file monitoring
-- Per-process behavioral profiling
+- Per-process profiling
 - Risk-based alert generation
 - Event correlation for suspicious activity
 - Lightweight kernel-space implementation
